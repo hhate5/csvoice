@@ -1,0 +1,64 @@
+# Telegram Bot
+aiogram==3.3.0
+python-dotenv==1.0.0
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.12.1
+
+# Audio processing
+pydub==0.25.1
+soundfile==0.12.1
+librosa==0.10.1
+
+# PyTorch with MPS support (macOS Apple Silicon)
+# Для Python 3.9 используем более старые версии
+torch==2.1.0
+torchaudio==2.1.0
+torchvision==0.16.0
+
+# CosyVoice dependencies
+numpy==1.24.3
+scipy==1.11.4
+sentencepiece==0.1.99
+transformers==4.44.2
+protobuf==4.25.1
+onnxruntime==1.16.3
+hydra-core==1.3.2
+omegaconf==2.3.0
+webrtcvad==2.0.10
+inflect==7.0.0
+cn2an==0.5.22
+pypinyin==0.50.0
+jieba==0.42.1
+g2p-en==2.1.0
+openai-whisper==20231117
+conformer==0.3.2
+HyperPyYAML==1.2.2
+
+# Utils
+aiohttp==3.9.1
+aiofiles==23.2.1
+requests==2.31.0
+tqdm==4.66.1
+
+# YAML (fix conflict)
+PyYAML==6.0.1
+
+# ModelScope (for CosyVoice)
+modelscope==1.18.0
+
+# Diffusers (для Matcha-TTS flow matching)
+diffusers==0.29.0
+
+# PyTorch Lightning (для Matcha-TTS)
+lightning==2.2.4
+
+# Rich (для прогресс-баров Matcha-TTS)
+rich==13.7.1
+
+# PyWorld (для pitch extraction в CosyVoice)
+pyworld==0.3.4
+
+# x-transformers (для CosyVoice 3 DiT)
+x-transformers==1.27.19
